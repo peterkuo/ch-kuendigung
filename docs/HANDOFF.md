@@ -47,3 +47,11 @@ node C:\projects\webApp\webapp-kit\tools\stability-smoke.mjs ch-kuendigung
 ## 已知限制與下一步
 - 各州偏遠市鎮或個別書面租約／GAV（集體勞動協議）可能另有特定解約日或較長預告期，已於介面及免責聲明提醒以書面契約為準。
 - 轉正（移除 `Beta`）前須補齊全 18 語系 UI 翻譯並通過 5 角色黑盒假人驗貨（Persona QA）。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T21:51:32.091Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/ch-kuendigung（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/ch-kuendigung/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs ch-kuendigung --sync --queue` 投遞至 `webApps` 待合批收錄。
